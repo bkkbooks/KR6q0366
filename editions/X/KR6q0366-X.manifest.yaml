@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6q0366/X/v1
+canonical_location: https://kanripo.org/bkk/KR6q0366/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 博山無異大禪語錄集要
+  identifiers:
+    krp: KR6q0366
+    cbeta: X72n1436
+    cbeta_old_id: X72n1436
+    authorityid: CA0005498
+    json_key: X1436
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X72/X72n1436.xml
+    old_id: X72n1436
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0366_000-X.yaml, hash: 'sha256:b83117c408eb42d6d5da65649fbc47b31ffd13692fa87e089392aa528a867f72'}
+  - {seq: 1, filename: KR6q0366_001-X.yaml, hash: 'sha256:7c297320b0c3e604d428b43fdd927f5999531ee6939d36843bb76b497f5f8859'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0366_000-X.markers.yaml, hash: 'sha256:bba3c3b04fa1046d78b07e5baee020a702e33d96fe494a141287ec4f68d69edf'}
+  - {seq: 1, role: markers, filename: assets/KR6q0366_001-X.markers.yaml, hash: 'sha256:0356d0b178583c826308af879c72d4200a1b13078b109382a99976768607142f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0366_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 686
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0366_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: No. 1436-A 愽山語錄集要序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0366_X_001-mulu-2
+    span:
+    - body
+    - 627
+    - 627
+  label: 語錄集要目錄
+  type: mulu
+  level: 1
+hash: sha256:c6ea80289effa7b698bee2b5a4b16d38b6b20a7dd58ad7eed0614ab85bbb4035

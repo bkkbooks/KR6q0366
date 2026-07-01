@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0366/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 博山無異大禪語錄集要
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X72/X72n1436.xml
+    old_id: X72n1436
+hash: sha256:b83117c408eb42d6d5da65649fbc47b31ffd13692fa87e089392aa528a867f72
