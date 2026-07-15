@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0366/v1
 canonical_location: https://kanripo.org/bkk/KR6q0366/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 博山無異大禪語錄集要
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0366_000.yaml, hash: 'sha256:b83117c408eb42d6d5da65649fbc47b31ffd13692fa87e089392aa528a867f72'}
-  - {seq: 1, filename: KR6q0366_001.yaml, hash: 'sha256:7c297320b0c3e604d428b43fdd927f5999531ee6939d36843bb76b497f5f8859'}
+  - {seq: 1, filename: KR6q0366_001.yaml, hash: 'sha256:719ddd163a0c79201b8523aeef7767c9cf887664529ef31734af67e0008f3529'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6q0366_000.markers.yaml, hash: 'sha256:7dd4fd06f5f5d1350051f06df887e30f9f12e6ab7d421e0e2be0404b98afb506'}
-  - {seq: 1, role: markers, filename: assets/KR6q0366_001.markers.yaml, hash: 'sha256:1f62a19ad2cff21bbe1a70aa109dc47184760e873bac32b2c20d23a408380c6b'}
+  - {seq: 1, role: markers, filename: assets/KR6q0366_001.markers.yaml, hash: 'sha256:f9417c154c55af3d7835163a8287532c43053972614619a8287e389a37c2d1bd'}
 table_of_contents:
 - ref:
     seq: 1
@@ -57,4 +57,7 @@ table_of_contents:
   label: 語錄集要目錄
   type: mulu
   level: 1
-hash: sha256:e52579502433c2274a09c396917579b6c74e1bb6c6679f0f83a191f6deb13b8a
+hash: sha256:a1b2d62c8dc29061123d46b7ab90f6083fa903ce92ce81c94367aa86839263a9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
